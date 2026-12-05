@@ -107,10 +107,14 @@
 }
 
 @article{vercellino2026measurement,
-  title   = {Measurement of Generative AI Workload Power Profiles for Whole-Facility Data Center Infrastructure Planning},
-  author  = {Vercellino, Roberto and Willard, Jared and Campos, Gustavo and {da Silva Pereira}, Weslley and Hull, Olivia and Selensky, Matthew and Mueller, Juliane},
-  year    = {2026},
-  journal = {arXiv preprint arXiv:2604.07345},
-  doi     = {10.48550/arXiv.2604.07345},
-  url     = {https://arxiv.org/abs/2604.07345}
+  title    = {Measurement of generative AI workload power profiles for whole-facility data center infrastructure planning},
+  journal  = {Advances in Applied Energy},
+  volume   = {24},
+  pages    = {100320},
+  year     = {2026},
+  issn     = {2666-7924},
+  doi      = {10.1016/j.adapen.2026.100320},
+  author   = {Roberto Vercellino and Jared Willard and Gustavo Campos and Weslley {da Silva Pereira} and Olivia Hull and Matt Selensky and Juliane Mueller},
+  keywords = {Data center, Artificial intelligence, GPU power consumption, High-performance computing, Energy modeling, Energy infrastructure planning},
+  abstract = {The rapid growth of generative artificial intelligence (AI) has introduced unprecedented computational demands, driving significant increases in the energy footprint of data centers. However, existing power consumption data is largely proprietary and reported at varying resolutions, creating challenges for estimating whole-facility energy use and planning energy infrastructure. We present a methodology that bridges this gap by linking high-resolution workload power measurements to whole-facility energy demand. Using NLR’s high-performance computing data center equipped with NVIDIA H100 GPUs, we measure power consumption of AI training, fine-tuning, and inference workloads at 0.1-second resolution using MLCommons and vLLM benchmarks for standardized profiling; the resulting dataset is publicly available. Training and fine-tuning workloads exhibit power fluctuations of up to 64% of rated TDP that scale with node count (36 kW at 16 nodes), while single-node inference power quickly saturates near 80% of TDP above 10 prompts/s. We scale these profiles to the whole-facility level using a bottom-up, event-driven model for a 10 MW colocation and 1 MW inference facility. At low-to-moderate utilization, facility power shows clear diurnal and weekly patterns tied to user behavior; at 80% utilization, these give way to a more grid-stable profile, but at the cost of 76% of colocation jobs queuing for an average of 6.5 h and 15% of inference prompts going unprocessed. Notably, even at full node utilization, facility power reached only 73%–80% of rated design capacity, revealing headroom for infrastructure sizing and flexibility. These results can inform infrastructure planning for grid connection, on-site generation, and distributed microgrids.}
 }
