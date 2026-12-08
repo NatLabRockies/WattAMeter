@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "WattAMeter: A Python Toolkit for Time-Series CPU and GPU Power Monitoring in HPC"
+authors:
+  - family-names: "da Silva Pereira"
+    given-names: "Weslley"
+    affiliation: "National Laboratory of the Rockies"
+    orcid: "https://orcid.org/0000-0002-6593-0503"
+  - family-names: "Clark"
+    given-names: "Struan"
+    affiliation: "National Laboratory of the Rockies"
+    orcid: "https://orcid.org/0000-0003-0078-6560"
+keywords:
+  - "Python"
+  - "energy monitoring"
+  - "power measurement"
+  - "HPC"
+  - "GPU"
+  - "CPU"
