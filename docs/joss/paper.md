@@ -25,7 +25,7 @@ bibliography: paper.bib
 
 # Summary
 
-WattAMeter is an open-source Python toolkit for CPU and GPU power telemetry which provides synchronized time-series data during computational workloads [@wattameter_software]. It targets users who need consistent measurement workflows in scientific and engineering environments without building custom instrumentation pipelines for each project.
+WattAMeter is an open-source Python toolkit for CPU and GPU power telemetry that provides synchronized time-series data during computational workloads [@wattameter_software]. It targets users who need consistent measurement workflows in scientific and engineering environments without building custom instrumentation pipelines for each project.
 
 The software provides both a Python API and a command-line interface (CLI). At runtime, it periodically samples metrics from Linux CPU powercap/RAPL interfaces and NVIDIA GPUs through NVML, then records structured logs for downstream analysis [@linuxpowercap; @nvidia_nvml]. Optional MQTT publishing enables live integration with dashboards and external monitoring services while retaining local file output as the default persistent record [@mqtt; @wattameter_mqtt_docs].
 
@@ -35,7 +35,7 @@ WattAMeter is designed for high-performance computing (HPC) workflows where jobs
 
 Energy and power are now central evaluation dimensions in computational research, especially in HPC systems where short-lived fluctuations can matter as much as totals. Users increasingly need time-resolved answers to questions such as when power or temperature spikes occur and how to mitigate them before they stress equipment, whether short transients correlate with instability or throttling, and whether power profile history can be used to forecast near-term demand for scheduler- or runtime-level decisions. Many existing tools focus on aggregate reporting, while researchers and operators still face practical gaps when they need scheduler-aware time-series telemetry that can be embedded directly into experiments and operations workflows.
 
-WattAMeter addresses this need by combining heterogeneous hardware telemetry into one Python-native interface and one CLI workflow. It supports periodic collection of CPU and GPU metrics in a common time-series format and can be launched as part of an experiment script or from Slurm job scripts. This lowers friction for users who need to run repeated measurements across different machines and software versions.
+WattAMeter addresses this need by combining heterogeneous hardware telemetry into one Python-native interface and one CLI workflow. It supports periodic collection of CPU and GPU metrics in a common time-series format, and can be launched as part of an experiment script or from Slurm job scripts. This lowers friction for users who need to run repeated measurements across different machines and software versions.
 
 The package emphasizes repeatability and operational simplicity:
 
@@ -90,7 +90,7 @@ This impact is already visible in two concrete outputs. WattAMeter was used to g
 
 Additional impact is evidenced by the deployment of WattAMeter as an NLR HPC module, with documented `module load wattameter` usage and scheduler guidance for production Slurm jobs [@nlr_wattameter_module]. The documentation includes concrete operational practices, including paired start/stop commands, interpretation of node-level CPU counters, and use of exclusive allocations for CPU analyses, indicating active use beyond a purely aspirational design.
 
-The project is structured for ongoing reuse:
+The project is structured for ongoing reuse, with:
 
 - permissive BSD-3-Clause licensing,
 - command-line and API documentation with runnable examples,
