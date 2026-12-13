@@ -19,6 +19,10 @@ authors:
 affiliations:
   - index: 1
     name: National Laboratory of the Rockies, United States
+reviewers:
+  - github: Deln0r
+    name: Ian Chechin
+    orcid: 0009-0001-4060-5261
 date: 18 September 2026
 bibliography: paper.bib
 ---
