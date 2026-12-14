@@ -23,6 +23,9 @@ reviewers:
   - github: Deln0r
     name: Ian Chechin
     orcid: 0009-0001-4060-5261
+  - github: ritwiktiwari
+    name: Ritwik Tiwari
+    orcid: 0009-0001-0811-5932
 date: 18 September 2026
 bibliography: paper.bib
 ---
