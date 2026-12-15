@@ -17,3 +17,23 @@ keywords:
   - "HPC"
   - "GPU"
   - "CPU"
+doi: 10.5281/zenodo.24142934
+url: "https://https://github.com/NatLabRockies/WattAMeter"
+preferred-citation:
+  type: article
+  authors:
+  - family-names: "da Silva Pereira"
+    given-names: "Weslley"
+    affiliation: "National Laboratory of the Rockies"
+    orcid: "https://orcid.org/0000-0002-6593-0503"
+  - family-names: "Clark"
+    given-names: "Struan"
+    affiliation: "National Laboratory of the Rockies"
+    orcid: "https://orcid.org/0000-0003-0078-6560"
+  doi: "10.21105/joss.11038"
+  journal: "The journal of open source software"
+  month: 9
+  title: "WattAMeter: A Python Toolkit for Time-Series CPU and GPU Power Monitoring in HPC"
+  issue: 128
+  volume: 11
+  year: 2026
