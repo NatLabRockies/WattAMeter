@@ -1,4 +1,5 @@
 [![CI](https://github.com/NatLabRockies/WattAMeter/actions/workflows/ci.yml/badge.svg)](https://github.com/NatLabRockies/WattAMeter/actions/workflows/ci.yml)
+[![DOI](https://joss.theoj.org/papers/10.21105/joss.11038/status.svg)](https://doi.org/10.21105/joss.11038)
 
 ![wattameter_logo](wattameter_logo.png)
 
@@ -154,8 +155,8 @@ For specific documentation of the NLR module, visit [https://natlabrockies.githu
 
 This software has been used in the following publications:
 
-- Vercellino, Roberto, Jared Willard, Gustavo Campos, Weslley da Silva Pereira, Olivia Hull, Matthew Selensky, and Juliane Mueller, "Measurement of Generative AI Workload Power Profiles for Whole-Facility Data Center Infrastructure Planning," [arXiv:2604.07345](https://arxiv.org/abs/2604.07345) (2026)
-- Vercellino, Roberto, Jared Willard, Gustavo Campos, Weslley da Silva Pereira, Olivia Hull, Matt Selensky, and Juliane Mueller. 2026. "Dataset of Generative AI Workload Power Profiles." NLR Data Catalog. Golden, CO: National Laboratory of the Rockies. Last updated: July 17, 2026. DOI: [10.7799/3025227](https://data.nlr.gov/submissions/312) — measured with WattAMeter
+- Roberto Vercellino, Jared Willard, Gustavo Campos, Weslley da Silva Pereira, Olivia Hull, Matt Selensky, Juliane Mueller, "Measurement of generative AI workload power profiles for whole-facility data center infrastructure planning," Advances in Applied Energy, 24, 2026. DOI: [10.1016/j.adapen.2026.100320](https://doi.org/10.1016/j.adapen.2026.100320)
+- Roberto Vercellino, Jared Willard, Gustavo Campos, Weslley da Silva Pereira, Olivia Hull, Matt Selensky, Juliane Mueller. 2026. "Dataset of Generative AI Workload Power Profiles." NLR Data Catalog. Golden, CO: National Laboratory of the Rockies. Last updated: July 17, 2026. DOI: [10.7799/3025227](https://data.nlr.gov/submissions/312)
 
 ## License
 
